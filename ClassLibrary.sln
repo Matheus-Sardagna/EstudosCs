@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Estoque ClassLibrary", "Estoque ClassLibrary.csproj", "{ADA399FE-B205-473D-85F4-D0C5DAFDAC54}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Models", "Models", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		EstoqueModel.cs = EstoqueModel.cs
+		ProdutoModel.cs = ProdutoModel.cs
+		UsuarioModel.cs = UsuarioModel.cs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Repositorys", "Repositorys", "{EEA54CA0-47BC-4529-8474-4E438A01C567}"
+	ProjectSection(SolutionItems) = preProject
+		EstoqueRepository.cs = EstoqueRepository.cs
+		ProdutoRepository.cs = ProdutoRepository.cs
+		UsuarioRepository.cs = UsuarioRepository.cs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Utils", "Utils", "{72E18F7D-03D7-4B2A-AE3E-D6F91F5401B4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Settings", "Settings", "{8E5B7CAD-E261-42E9-9224-2DB37BED5789}"
+	ProjectSection(SolutionItems) = preProject
+		AppSetings.cs = AppSetings.cs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{4E734D56-170C-4292-966F-F51B2AF58FB3}"
+	ProjectSection(SolutionItems) = preProject
+		ConnectioFactory.cs = ConnectioFactory.cs
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ADA399FE-B205-473D-85F4-D0C5DAFDAC54}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADA399FE-B205-473D-85F4-D0C5DAFDAC54}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADA399FE-B205-473D-85F4-D0C5DAFDAC54}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADA399FE-B205-473D-85F4-D0C5DAFDAC54}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2F9C28FF-98DE-40A4-BA8A-BAD10EC36054}
+	EndGlobalSection
+EndGlobal
